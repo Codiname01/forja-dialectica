@@ -1,0 +1,203 @@
+{
+  "generated_at": "2026-03-28T13:24:11",
+  "root": "/mnt/data/forjadialogica_v4_3_pack",
+  "status": "ok",
+  "checks": {
+    "required_files": {
+      "required": {
+        "entry_file": "/mnt/data/forjadialogica_v4_3_pack/dialogo_prod_v4_3.py",
+        "config_file": "/mnt/data/forjadialogica_v4_3_pack/config_v4_3.json",
+        "package_dir": "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3",
+        "tests_dir": "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3",
+        "corpus_dir": "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra",
+        "notes_file": "/mnt/data/forjadialogica_v4_3_pack/V4_3_NOTAS.md",
+        "requirements_file": "/mnt/data/forjadialogica_v4_3_pack/REQUISITOS_RUNTIME.txt",
+        "release_check": "/mnt/data/forjadialogica_v4_3_pack/release_check.py",
+        "package_init": "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/__init__.py",
+        "package_cli": "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/cli.py",
+        "package_defaults": "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/defaults.py",
+        "test_file": "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/test_parser_audit_v4_3.py"
+      },
+      "missing": {},
+      "entry_file": "/mnt/data/forjadialogica_v4_3_pack/dialogo_prod_v4_3.py",
+      "config_file": "/mnt/data/forjadialogica_v4_3_pack/config_v4_3.json",
+      "package_dir": "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3",
+      "tests_dir": "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3",
+      "notes_file": "/mnt/data/forjadialogica_v4_3_pack/V4_3_NOTAS.md",
+      "corpus_dir": "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra"
+    },
+    "source_scan_files": [
+      "/mnt/data/forjadialogica_v4_3_pack/REQUISITOS_RUNTIME.txt",
+      "/mnt/data/forjadialogica_v4_3_pack/V4_3_NOTAS.md",
+      "/mnt/data/forjadialogica_v4_3_pack/config_v4_3.json",
+      "/mnt/data/forjadialogica_v4_3_pack/dialogo_prod_v4_3.py",
+      "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/__init__.py",
+      "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/audit.py",
+      "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/cli.py",
+      "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/config.py",
+      "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/corpus.py",
+      "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/defaults.py",
+      "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/engine.py",
+      "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/models.py",
+      "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/parser.py",
+      "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/qc.py",
+      "/mnt/data/forjadialogica_v4_3_pack/forjadialogica_v4_3/utils.py",
+      "/mnt/data/forjadialogica_v4_3_pack/release_check.py",
+      "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/__init__.py",
+      "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/test_parser_audit_v4_3.py"
+    ],
+    "compile_python": {
+      "ok": true,
+      "errors": []
+    },
+    "entrypoint_import": {
+      "ok": true,
+      "line1": "from forjadialogica_v4_3.cli import main",
+      "expected": "from forjadialogica_v4_3.cli import main"
+    },
+    "forbidden_refs": {
+      "ok": true,
+      "items": []
+    },
+    "corpus_inventory": {
+      "ok": true,
+      "count": 5,
+      "files": [
+        "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra/01_socratico_basico.txt",
+        "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra/02_aliases_y_aparato.txt",
+        "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra/03_cambio_legitimo_escena.txt",
+        "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra/04_perfil_intimo.txt",
+        "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra/05_empresa_vs_iglesia.txt"
+      ]
+    },
+    "import_smoke": {
+      "ok": true,
+      "returncode": 0,
+      "stdout": "4.3.0",
+      "stderr": ""
+    },
+    "tests": {
+      "ok": true,
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.014s\n\nOK\n"
+    },
+    "corpus_regression": {
+      "ok": true,
+      "returncode": 0,
+      "stdout": "Reporte de corpus exportado en: /mnt/data/forjadialogica_v4_3_pack/release_check_corpus_report.json\nCorpus analizado: 5 ok | 0 fallos | 0 con drift duro\n",
+      "stderr": "",
+      "report_path": "/mnt/data/forjadialogica_v4_3_pack/release_check_corpus_report.json",
+      "report": {
+        "generated_at": "2026-03-28T13:24:16",
+        "corpus_dir": "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra",
+        "file_count": 5,
+        "files": [
+          {
+            "file": "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra/01_socratico_basico.txt",
+            "status": "ok",
+            "dialogs": 3,
+            "warnings": 0,
+            "errors": 0,
+            "hard_drift": 0,
+            "legitimate_style_shifts": 0,
+            "preview": {
+              "speakers": [
+                "Alex",
+                "Camila",
+                "Marcelo"
+              ],
+              "hard_problems": [],
+              "soft_problems": []
+            }
+          },
+          {
+            "file": "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra/02_aliases_y_aparato.txt",
+            "status": "ok",
+            "dialogs": 3,
+            "warnings": 0,
+            "errors": 0,
+            "hard_drift": 0,
+            "legitimate_style_shifts": 0,
+            "preview": {
+              "speakers": [
+                "Alex",
+                "Aparato-Iglesia",
+                "Narrador"
+              ],
+              "hard_problems": [],
+              "soft_problems": []
+            }
+          },
+          {
+            "file": "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra/03_cambio_legitimo_escena.txt",
+            "status": "ok",
+            "dialogs": 2,
+            "warnings": 0,
+            "errors": 0,
+            "hard_drift": 0,
+            "legitimate_style_shifts": 1,
+            "preview": {
+              "speakers": [
+                "Alex"
+              ],
+              "hard_problems": [],
+              "soft_problems": []
+            }
+          },
+          {
+            "file": "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra/04_perfil_intimo.txt",
+            "status": "ok",
+            "dialogs": 2,
+            "warnings": 0,
+            "errors": 0,
+            "hard_drift": 0,
+            "legitimate_style_shifts": 0,
+            "preview": {
+              "speakers": [
+                "Narrador",
+                "Protagonista"
+              ],
+              "hard_problems": [],
+              "soft_problems": []
+            }
+          },
+          {
+            "file": "/mnt/data/forjadialogica_v4_3_pack/tests_v4_3/corpus_muestra/05_empresa_vs_iglesia.txt",
+            "status": "ok",
+            "dialogs": 3,
+            "warnings": 0,
+            "errors": 0,
+            "hard_drift": 0,
+            "legitimate_style_shifts": 0,
+            "preview": {
+              "speakers": [
+                "Aparato-Empresa",
+                "Aparato-Iglesia",
+                "Marcelo"
+              ],
+              "hard_problems": [],
+              "soft_problems": []
+            }
+          }
+        ],
+        "summary": {
+          "parsed_ok": 5,
+          "parse_fail": 0,
+          "hard_drift_files": 0,
+          "warning_files": 0,
+          "total_dialogs": 13
+        }
+      }
+    }
+  },
+  "failures": [],
+  "package": {
+    "namespace": "forjadialogica_v4_3",
+    "constants": {
+      "APP_VERSION": "4.3.0",
+      "STATE_VERSION": 10,
+      "DEFAULT_CONFIG_FILENAME": "config_v4_3.json"
+    }
+  }
+}
